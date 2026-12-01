@@ -1,0 +1,13 @@
+# Clean-room starter snippet for ~/.codex/config.toml
+# Merge only the keys you need; never store API keys in config.toml.
+
+# Prefer workspace-scoped execution by default
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+# Keep instruction discovery layered (global ~/.codex/AGENTS.md + repo AGENTS.md)
+project_doc_max_bytes = 32768
+
+[shell_environment_policy]
+# Avoid leaking unrelated secret env vars into child shells unless explicitly passed
+inherit = "core"
