@@ -95,7 +95,7 @@ Interested in the Enhanced edition, team workshops, or architecture consulting?
 - **Website:** [dariolink.com](https://www.dariolink.com)
 - **Email:** [zdclink@gmail.com](mailto:zdclink@gmail.com)
 - **GitHub:** [github.com/dario-github](https://github.com/dario-github)
-- **LinkedIn:** [linkedin.com/in/dariozhang](https://www.linkedin.com/in/dariozhang)
+- **LinkedIn:** [linkedin.com/in/dongcheng-dario-z-033637a0](https://www.linkedin.com/in/dongcheng-dario-z-033637a0)
 
 ## License
 
